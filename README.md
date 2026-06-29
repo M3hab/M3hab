@@ -1,12 +1,10 @@
 Salute!🖖
-my name is mohab ,iam from the lands of the pyramids 🇪🇬
--Student At Ain Shams University  
--Studying Mathematics and Computer Science
+My name is Mohab, and I am from Egypt 🇪🇬.
 
--iam hopping to learn more about open-source community and linux
- and also whish to contribute to anything related to GNU/linux.
- learn more about OS devoloping and hardware hacking 
-</n>qaleghneS🖖
+Student at Ain Shams University (Studying Mathematics and Computer Science)
+I am hoping to learn more about the open-source community and Linux.
+I wish to contribute to projects related to GNU/Linux, OS development, and hardware hacking.
+I'm looking forward to learning as much as I can and filling my GitHub README with contributions!
 <!--
 **M3hab/M3hab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
